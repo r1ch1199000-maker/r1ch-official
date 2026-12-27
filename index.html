@@ -1,21 +1,93 @@
 
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#07111f">
-<meta name="description" content="وب‌سایت رسمی R1CH">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>R1CH | Official Website</title>
-
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-  font-family:Tahoma,Arial,sans-serif;
-  background:#050b14;color:#edf7ff;
-  line-height:1.9;
+*{box-sizing:border-box}
+body{margin:0;background:#050b14;color:#edf7ff;font-family:Tahoma,Arial;line-height:2}
+header{background:#091525;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #285274}
+.logo{font-size:30px;font-weight:bold;color:#91dcff;letter-spacing:4px}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+a{color:#c6eaff;text-decoration:none}
+button{background:#123b5b;color:white;border:1px solid #65bde9;padding:9px 14px;border-radius:8px}
+.hero{text-align:center;padding:95px 15px;background:radial-gradient(circle,#17476c,#07111f 70%)}
+.hero h1{font-size:75px;color:#a6e5ff;margin:0}
+.hero p{color:#d1eaff}
+section{padding:45px 8%}
+h2{color:#8bdcff}
+.card{background:#10243a;border:1px solid #285274;padding:22px;border-radius:15px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+footer{text-align:center;padding:25px;background:#091525;color:#91b9d5}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">R1CH ❄️</div>
+<nav>
+<a href="#about">معرفی</a>
+<a href="#news">اخبار</a>
+<a href="#gallery">گالری</a>
+<a href="#contact">ارتباط</a>
+</nav>
+<button onclick="lang()">English / فارسی</button>
+</header>
+
+<div class="hero">
+<h1>R1CH</h1>
+<p id="welcome">به دنیای رسمی R1CH خوش آمدید</p>
+</div>
+
+<section id="about">
+<h2 id="aboutTitle">درباره R1CH</h2>
+<div class="card">
+<h3>ICE STYLE ❄️</h3>
+<p id="aboutText">اینجا خانه رسمی برند R1CH است؛ دنیایی برای انتشار اخبار، تصاویر، ادیت‌ها و ارتباط با مخاطبان.</p>
+</div>
+</section>
+
+<section id="news">
+<h2 id="newsTitle">اخبار و مطالب جدید</h2>
+<div class="card">
+<h3>به‌زودی...</h3>
+<p>اخبار و پست‌های جدید R1CH در این قسمت منتشر می‌شوند.</p>
+</div>
+</section>
+
+<section id="gallery">
+<h2 id="galleryTitle">گالری تصاویر</h2>
+<div class="grid">
+<div class="card">❄️ رضایت‌ها</div>
+<div class="card">📸 تصاویر کانال</div>
+<div class="card">🎨 ادیت‌ها و تصاویر</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 id="contactTitle">ارتباط با R1CH</h2>
+<div class="card">
+<p>لینک کانال‌ها، گپ‌ها و پیام ناشناس به‌زودی اینجا قرار می‌گیرند.</p>
+</div>
+</section>
+
+<footer>R1CH © 2026 | All Rights Reserved</footer>
+
+<script>
+let english=false;
+function lang(){
+english=!english;
+document.documentElement.lang=english?"en":"fa";
+document.documentElement.dir=english?"ltr":"rtl";
+document.getElementById("welcome").textContent=english?"Welcome to the official R1CH website":"به دنیای رسمی R1CH خوش آمدید";
+document.getElementById("aboutTitle").textContent=english?"About R1CH":"درباره R1CH";
+document.getElementById("aboutText").textContent=english?"The official home of R1CH, featuring news, photos and edits.":"اینجا خانه رسمی برند R1CH است؛ دنیایی برای انتشار اخبار، تصاویر، ادیت‌ها و ارتباط با مخاطبان.";
+document.getElementById("newsTitle").textContent=english?"Latest News":"اخبار و مطالب جدید";
+document.getElementById("galleryTitle").textContent=english?"Gallery":"گالری تصاویر";
+document.getElementById("contactTitle").textContent=english?"Contact R1CH":"ارتباط با R1CH";
 }
-header{
-  padding:18px 7%;
-  display:flex;justify-content:space-between;
- 
+</script>
+</body>
+</html>
